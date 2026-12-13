@@ -6,3 +6,6 @@
 
 ## Project Overview
 This project demonstrates collaborative development using Git and GitHub.
+
+## Branch Management
+Used feature-1 and feature-2 branches to practice parallel development.
