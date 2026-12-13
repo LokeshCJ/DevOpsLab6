@@ -9,3 +9,6 @@ This project demonstrates collaborative development using Git and GitHub.
 
 ## Branch Management
 Used feature-1 and feature-2 branches to practice parallel development.
+
+## Pull Request Workflow
+Created pull requests, reviewed code changes, added review comments, and merged approved changes.
