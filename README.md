@@ -3,3 +3,6 @@
 ## Daily Progress - December 13, 2026
 - Reviewed the GitHub collaboration workflow.
 - Documented the completion of feature branches, pull requests, code reviews, and branch management.
+
+## Project Overview
+This project demonstrates collaborative development using Git and GitHub.
